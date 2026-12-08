@@ -5,4 +5,4 @@ We build web apps, mobile apps, APIs and integrations, with deep expertise in AI
 
 🌐 [semclave.com](https://semclave.com) · ✉️ hello@semclave.com · 📍 Sri Lanka
 
-Work with us → hello@semclave.com
+Work with us → dev@semclave.com
